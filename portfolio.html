@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Meti | Video Editor & Graphic Designer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212;
+            color: #E0E0E0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 1.5rem;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin-bottom: 2.5rem;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 50%;
+            height: 4px;
+            background-color: #6366F1;
+            border-radius: 9999px;
+        }
+        .video-container {
+            position: relative;
+            width: 100%;
+            padding-top: 56.25%; /* 16:9 Aspect Ratio */
+            border-radius: 1rem;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease-in-out;
+        }
+        .video-container:hover {
+            transform: translateY(-5px);
+        }
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .skill-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background-color: #2D2D2D;
+            color: #CFCFCF;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+        .tab-button {
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            font-weight: 600;
+            color: #E0E0E0;
+            background-color: #2D2D2D;
+            transition: background-color 0.3s;
+        }
+        .tab-button:hover {
+            background-color: #4A4A4A;
+        }
+        .tab-button.active {
+            background-color: #6366F1;
+            color: #FFFFFF;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+
+    <!-- Header & Navigation -->
+    <header class="bg-gray-800 py-6 sticky top-0 z-50 shadow-lg">
+        <div class="container flex justify-between items-center">
+            <a href="#hero" class="text-3xl font-bold text-white tracking-wide">Bharat Meti</a>
+            <nav class="space-x-8">
+                <a href="#about" class="text-gray-300 hover:text-white transition-colors duration-300">About</a>
+                <a href="#portfolio" class="text-gray-300 hover:text-white transition-colors duration-300">Portfolio</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- Hero Section -->
+        <section id="hero" class="py-24 text-center">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-5xl font-extrabold text-white mb-4 leading-tight">Video Editor & Graphic Designer</h1>
+                <p class="text-lg text-gray-400 mb-8">
+                    Crafting engaging visual stories with a passion for innovation and a keen eye for detail.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#portfolio" class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-300 shadow-lg">
+                        View My Work
+                    </a>
+                    <a href="#contact" class="bg-gray-700 hover:bg-gray-600 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-300 shadow-lg">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24">
+            <h2 class="section-title text-center">About Me</h2>
+            <div class="flex flex-col lg:flex-row items-center space-y-8 lg:space-y-0 lg:space-x-12">
+                <div class="lg:w-1/2">
+                    <img src="https://placehold.co/600x400/2D2D2D/CFCFCF?text=Your+Professional+Photo" alt="Professional portrait of Bharat Meti" class="rounded-2xl shadow-xl transition-transform duration-300 hover:scale-105">
+                </div>
+                <div class="lg:w-1/2 space-y-6 text-gray-300">
+                    <p>
+                        A highly motivated and creative Video Editor & Graphic Designer with a strong foundation in visual storytelling. I'm proficient in a range of industry-standard software including Premiere Pro, Photoshop, and After Effects.
+                    </p>
+                    <p>
+                        I'm eager to apply my technical skills and innovative mindset to create impactful visual solutions and contribute to a dynamic team. I have experience with VFX compositing, color grading, and audio synchronization to produce high-quality video content.
+                    </p>
+                    <div>
+                        <h3 class="text-xl font-bold text-white mb-2">Skills:</h3>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-badge">Video Editing</span>
+                            <span class="skill-badge">Graphic Design</span>
+                            <span class="skill-badge">Premiere Pro</span>
+                            <span class="skill-badge">Photoshop</span>
+                            <span class="skill-badge">After Effects</span>
+                            <span class="skill-badge">Illustrator</span>
+                            <span class="skill-badge">VFX Compositing</span>
+                            <span class="skill-badge">Audio Editing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section with Tabs -->
+        <section id="portfolio" class="py-24">
+            <h2 class="section-title text-center">My Portfolio</h2>
+            
+            <!-- Tab Navigation -->
+            <div class="flex justify-center flex-wrap gap-4 mb-12">
+                <button class="tab-button active" onclick="showTab('video-editing-tab')">Video Editing</button>
+                <button class="tab-button" onclick="showTab('graphic-design-tab')">Graphic Design</button>
+                <button class="tab-button" onclick="showTab('vfx-tab')">VFX</button>
+                <button class="tab-button" onclick="showTab('audio-editing-tab')">Audio Editing</button>
+            </div>
+
+            <!-- Tab Content -->
+            <div id="video-editing-tab" class="tab-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Project 1 (Canva Video) -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <div style="position: relative; width: 100%; height: 0; padding-top: 56.2500%;
+                            padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 1.6em; margin-bottom: 0.9em; overflow: hidden;
+                            border-radius: 8px; will-change: transform;">
+                            <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0;margin: 0;"
+                                src="https://www.canva.com/design/DAGygfsVydU/ZKfCP9k-HemIQZCjh7MY2g/watch?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+                            </iframe>
+                         </div>
+                         <a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAGygfsVydU&#x2F;ZKfCP9k-HemIQZCjh7MY2g&#x2F;watch?utm_content=DAGygfsVydU&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Design</a> by Bharat Meti
+                         <h3 class="text-xl font-semibold text-white mb-2">Project Title 1</h3>
+                         <p class="text-sm text-gray-400">Brief description of the project. Mention your role and the software used (e.g., edited in Premiere Pro and After Effects).</p>
+                    </div>
+                    <!-- Placeholder Video 2 -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <div class="video-container mb-4">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/K9yq2h-T14Y?si=tX6x3uE9zG2wzM_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                         </div>
+                         <h3 class="text-xl font-semibold text-white mb-2">Project Title 2</h3>
+                         <p class="text-sm text-gray-400">Brief description of the project. Mention your role and the software used.</p>
+                    </div>
+                    <!-- Placeholder Video 3 -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <div class="video-container mb-4">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/K9yq2h-T14Y?si=tX6x3uE9zG2wzM_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                         </div>
+                         <h3 class="text-xl font-semibold text-white mb-2">Project Title 3</h3>
+                         <p class="text-sm text-gray-400">Brief description of the project. Mention your role and the software used.</p>
+                    </div>
+                    <!-- Placeholder Video 4 -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <div class="video-container mb-4">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/K9yq2h-T14Y?si=tX6x3uE9zG2wzM_l" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                         </div>
+                         <h3 class="text-xl font-semibold text-white mb-2">Project Title 4</h3>
+                         <p class="text-sm text-gray-400">Brief description of the project. Mention your role and the software used.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="graphic-design-tab" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Placeholder Graphic Design Project 1 -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <img src="https://placehold.co/600x400/2D2D2D/CFCFCF?text=Graphic+Design+Work+1" alt="Graphic Design work" class="rounded-lg mb-4">
+                         <h3 class="text-xl font-semibold text-white mb-2">Graphic Design Project</h3>
+                         <p class="text-sm text-gray-400">This project demonstrates my skills in graphic design using tools like Adobe Photoshop and Illustrator.</p>
+                    </div>
+                    <!-- Placeholder Graphic Design Project 2 -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                         <img src="https://placehold.co/600x400/2D2D2D/CFCFCF?text=Graphic+Design+Work+2" alt="Graphic Design work" class="rounded-lg mb-4">
+                         <h3 class="text-xl font-semibold text-white mb-2">Logo Design</h3>
+                         <p class="text-sm text-gray-400">A personal project focusing on logo creation and brand identity concepts.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="vfx-tab" class="tab-content hidden">
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Placeholder VFX Project -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                        <div class="video-container mb-4">
+                            <iframe width="560" height="315" src="https://www.youtube.com/embed/40961kXgK5c?si=h2wL1p_J8B7rL3K0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <h3 class="text-xl font-semibold text-white mb-2">VFX Compositing Reel</h3>
+                        <p class="text-sm text-gray-400">A compilation of visual effects and compositing work completed using After Effects.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="audio-editing-tab" class="tab-content hidden">
+                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Placeholder Audio Editing Project -->
+                    <div class="bg-gray-800 rounded-xl p-6 shadow-md transition-shadow duration-300 hover:shadow-xl">
+                        <img src="https://placehold.co/600x400/2D2D2D/CFCFCF?text=Audio+Editing+Work" alt="Audio Editing project" class="rounded-lg mb-4">
+                        <h3 class="text-xl font-semibold text-white mb-2">Sound Design & Editing Project</h3>
+                        <p class="text-sm text-gray-400">A project showcasing my ability to synchronize and edit audio to enhance the visual storytelling.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 text-center">
+            <h2 class="section-title">Get in Touch</h2>
+            <p class="text-lg text-gray-400 mb-8 max-w-2xl mx-auto">
+                Interested in working together? I'm always open to new opportunities. Feel free to reach out to me with your project details.
+            </p>
+            <div class="flex justify-center items-center space-x-6">
+                <a href="mailto:bharatmet@gmail.com" class="text-indigo-400 hover:text-indigo-300 transition-colors duration-300">
+                    <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-8 5-8-5h16zm0 12H4V8l8 5.06L20 8v10z"/>
+                    </svg>
+                </a>
+                <a href="tel:+917975916247" class="text-indigo-400 hover:text-indigo-300 transition-colors duration-300">
+                    <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.34 1.02-.24 1.12.33 2.33.51 3.57.51.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.18 2.46.51 3.57.1.35.03.75-.24 1.02l-2.2 2.2z"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="text-sm text-gray-500 mt-4">
+                Phone: +91-7975916247 | Email: bharatmet@gmail.com
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 py-6 mt-12 text-center text-gray-500">
+        &copy; <span id="current-year"></span> Bharat Meti. All Rights Reserved.
+    </footer>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // JavaScript for tab switching
+        function showTab(tabId) {
+            // Get all tab content elements
+            const tabContents = document.querySelectorAll('.tab-content');
+            // Hide all tab content
+            tabContents.forEach(content => {
+                content.classList.add('hidden');
+            });
+
+            // Get all tab buttons
+            const tabButtons = document.querySelectorAll('.tab-button');
+            // Remove active class from all buttons
+            tabButtons.forEach(button => {
+                button.classList.remove('active');
+            });
+
+            // Show the selected tab content and add the active class to the button
+            document.getElementById(tabId).classList.remove('hidden');
+            document.querySelector(`[onclick="showTab('${tabId}')"]`).classList.add('active');
+        }
+    </script>
+
+</body>
+</html>
